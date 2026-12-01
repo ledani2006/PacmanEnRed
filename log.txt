@@ -1,0 +1,6 @@
+Por algún motivo rol es nulo : 
+Codigo : 16 
+Fila : 24 
+Columna : 52
+Vidas : 10
+Puntuacion : 27

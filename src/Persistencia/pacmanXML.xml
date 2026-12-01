@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapa SYSTEM "pacmanDTD.dtd">
+<mapa numFilas="18" numColumnas="41" caracterPared="#" caracterPunto=".">
+    <posicionInicial tipo="jugador">
+        <fila>1</fila>
+        <columna>8</columna>
+    </posicionInicial>
+    <posicionInicial tipo="jugador">
+        <fila>1</fila>
+        <columna>24</columna>
+    </posicionInicial>
+    <posicionInicial tipo="fantasma">
+        <fila>10</fila>
+        <columna>13</columna>
+    </posicionInicial>
+    <posicionInicial tipo="fantasma">
+        <fila>10</fila>
+        <columna>22</columna>
+    </posicionInicial>
+    <posicionInicial tipo="fantasma">
+        <fila>16</fila>
+        <columna>24</columna>
+    </posicionInicial>
+    <caracteres>
+        <![CDATA[
+#########################################
+#..     p.  .    .      p     ..  .     #
+# ##################################### #
+# #      .              ..            # #
+# #.###.#####.###.#####.###.#####.### # #
+#                                       #
+# ####### #####     ##### ############  #
+# #.##.## ## ##     #.#.# #  #  .#   #  #
+#      .# #. ##     #   # #  # ###   #  #
+# ####### ## ########## # #### #######  #
+#            f        f                 #
+# ####### #####     ##### ############  #
+# #     #        #        #          #  #
+# #.### # #####  #  ##### # ###.## # #  #
+# ..#.#          #          #.#.o# # #  #
+# #.#.#########  #  #####.#.# #  # # #  #
+# ...                   f     ...       #
+#########################################
+        ]]>
+    </caracteres>
+</mapa>

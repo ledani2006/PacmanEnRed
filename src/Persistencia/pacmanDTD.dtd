@@ -1,0 +1,12 @@
+<!ELEMENT mapa (posicionInicial+, caracteres)>
+<!ATTLIST mapa
+  numFilas CDATA #REQUIRED
+  numColumnas CDATA #REQUIRED
+  caracterPared CDATA #REQUIRED
+  caracterPunto CDATA #REQUIRED>
+<!ELEMENT posicionInicial (fila, columna)>
+<!ATTLIST posicionInicial tipo (jugador|fantasma) #REQUIRED>
+<!ELEMENT fila (#PCDATA)>
+<!ELEMENT columna (#PCDATA)>
+<!ELEMENT caracteres (#PCDATA)>
+
