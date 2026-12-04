@@ -79,7 +79,7 @@ class EstadoAppEnPartida extends EstadoApp {
 		}
 		
 		try {
-			TerminalHelper.esperar(100);
+			Thread.sleep(100);
 		} catch (Exception e) {
 			e.printStackTrace();
 		}
