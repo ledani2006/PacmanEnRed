@@ -140,7 +140,7 @@ public class ConexionProtocolo implements ServicioConexionProtocolo {
 	private Respuesta leerRespuestaObtenerMapa() throws IOException {
 		int numFilas = this.lectura.read();
 		int numColumnas = this.lectura.read();
-		byte[] mapa = this.lectura.readNBytes(numFilas * numColumnas);
+		byte[] mapa = this.leerNBytes(numFilas * numColumnas);
 		
 		return new RespuestaObtenerMapa(new Mapa(numFilas, numColumnas, mapa));
 	}
