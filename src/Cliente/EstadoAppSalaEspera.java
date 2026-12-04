@@ -93,7 +93,7 @@ class EstadoAppSalaEspera extends EstadoApp {
 
 		// Acoplado a TerminalHelper, que quería evitar, pero que mas da.
 		try {
-			TerminalHelper.esperar(100);
+			Thread.sleep(100);
 		} catch (Exception e) {
 			e.printStackTrace();
 		}

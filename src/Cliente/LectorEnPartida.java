@@ -46,14 +46,13 @@ public class LectorEnPartida extends Thread {
 				if (tecla != 0) tecla = 0;
 
 				try {
-					TerminalHelper.esperar(30);
+					Thread.sleep(30);
 				} catch (InterruptedException e) {
 					this.interrupt();
 					break;
 				}
 			}
 		} catch (IOException e) {
-			e.printStackTrace();
 		} finally {
 			TerminalHelper.restaurarEstado();
 		}

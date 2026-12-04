@@ -140,7 +140,7 @@ public class ConexionProtocolo implements ServicioConexionProtocolo {
 	private Respuesta leerRespuestaObtenerMapa() throws IOException {
 		int numFilas = this.lectura.read();
 		int numColumnas = this.lectura.read();
-		byte[] mapa = this.lectura.readNBytes(numFilas * numColumnas);
+		byte[] mapa = this.leerNBytes(numFilas * numColumnas);
 		
 		return new RespuestaObtenerMapa(new Mapa(numFilas, numColumnas, mapa));
 	}
@@ -232,14 +232,28 @@ public class ConexionProtocolo implements ServicioConexionProtocolo {
 	}
 	
 	private InetAddress leerDireccion() throws IOException {
-		byte[] direccionBytes = this.lectura.readNBytes(4);
+		byte[] direccionBytes = this.leerNBytes(4);
 		return InetAddress.getByAddress(direccionBytes);
 	}
 
 	private int leerPuerto() throws IOException {
-		byte[] puertoBytes = this.lectura.readNBytes(2);
+		byte[] puertoBytes = this.leerNBytes(2);
 		int puerto = (puertoBytes[0] & 0xFF) << 8 | (puertoBytes[1] & 0xFF);
 		return puerto;
+	}
+
+	private byte[] leerNBytes(int n) throws IOException {
+		if (n < 0) throw new IllegalArgumentException("No puedes leer una cantidad negativa de bytes");
+
+		byte[] resultado = new byte[n];
+		int leidos = 0;
+		int totalLeidos = 0;
+		while (totalLeidos < n) {
+			leidos = this.lectura.read(resultado, totalLeidos, n - totalLeidos);
+			totalLeidos += leidos;
+		}
+
+		return resultado;
 	}
 
 	@Override

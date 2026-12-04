@@ -56,7 +56,6 @@ public class GestorSalaEspera implements ServicioSalaEspera {
 				}
 
 			} catch (IOException e) {
-				e.printStackTrace();
 			}
 		}
 
