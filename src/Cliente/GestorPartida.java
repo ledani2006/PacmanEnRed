@@ -63,7 +63,8 @@ public class GestorPartida implements ServicioPartida {
 				this.servidor.enviarComando(comandoObtenerMapa);
 				Respuesta respuesta = this.servidor.leerRespuesta();
 
-				if (respuesta instanceof RespuestaObtenerMapa r) {
+				if (respuesta instanceof RespuestaObtenerMapa) {
+					RespuestaObtenerMapa r = (RespuestaObtenerMapa) respuesta;
 					return new Resultado<Mapa>(true, r.obtenerDato());
 				}
 
@@ -81,7 +82,8 @@ public class GestorPartida implements ServicioPartida {
 				this.servidor.enviarComando(comandoObtenerEstadoPartida);
 				Respuesta respuesta = this.servidor.leerRespuesta();
 
-				if (respuesta instanceof RespuestaObtenerEstadoPartida r) {
+				if (respuesta instanceof RespuestaObtenerEstadoPartida) {
+					RespuestaObtenerEstadoPartida r = (RespuestaObtenerEstadoPartida) respuesta;
 					return new Resultado<EstadoPartida>(true, r.obtenerDato());
 				}
 
