@@ -33,7 +33,7 @@ public class Salas implements Codificable, Iterable<Sala>{
 		this.lock.readLock().lock();
 		
 		try {
-			return List.copyOf(this.salas.values());
+			return Collections.unmodifiableList(new ArrayList<>(listaOriginal));
 		} finally {
 			this.lock.readLock().unlock(); 
 		}
