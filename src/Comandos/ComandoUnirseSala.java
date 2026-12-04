@@ -14,7 +14,7 @@ import Sala.Usuario;
 public class ComandoUnirseSala implements ComandoSalas {
 	private Sala sala; 
 	// CUIDADO QUE ESTE OBJETO NO TIENE POR QUE ESTAR EN SALAS.
-	// LO QUE SÍ QUE PUEDE HABER ES UNA SALA CON LA MISMA CLAVE.
+	// LO QUE SI QUE PUEDE HABER ES UNA SALA CON LA MISMA CLAVE.
 	
 	private Usuario invitado;
 	
