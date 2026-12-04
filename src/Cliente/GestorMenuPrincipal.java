@@ -63,7 +63,8 @@ public class GestorMenuPrincipal implements ServicioMenuPrincipal {
 			this.servidor.enviarComando(new ComandoObtenerSalas());
 			Respuesta respuesta = this.servidor.leerRespuesta();
 			
-			if (respuesta instanceof RespuestaObtenerSalas r) {
+			if (respuesta instanceof RespuestaObtenerSalas) {
+				RespuestaObtenerSalas r = (RespuestaObtenerSalas) respuesta;
 				return new Resultado<Salas>(true, r.obtenerDato());
 			}
 			
