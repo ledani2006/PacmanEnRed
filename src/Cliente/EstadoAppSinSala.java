@@ -9,11 +9,11 @@ import Sala.Salas;
 
 class EstadoAppSinSala extends EstadoApp {
 	private static final String tituloMenuPrincipal = "Escoga una opción de las siguientes : ";
-	private static final List<String> opciones = List.of(new String[]{
-			"Crear una sala.",
+	private static final List<String> opciones = Collections.unmodifiableList(Arrays.asList(
+		    "Crear una sala.",
 			"Unirte a una sala.",
 			"Cerrar la aplicación."
-	});
+	));
     private final ServicioMenuPrincipal gestorMenuPrincipal;
 	
     private Scanner teclado;
