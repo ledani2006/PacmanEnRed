@@ -35,13 +35,15 @@ class EstadoSinSala extends EstadoAtendedor {
 				
 				respuestaAux = comandoSalasAux.ejecutar(Servidor.salasAbiertas);
 				
-				if (comandoSalasAux instanceof ComandoCrearSala c) {
+				if (comandoSalasAux instanceof ComandoCrearSala) {
+					ComandoCrearSala c = (ComandoCrearSala) comandoSalasAux;
 					salaAux = c.obtenerSala();
 					if (salaAux != null && Servidor.salasAbiertas.existeSala(salaAux)) {
 						this.atendedor.setSala(Servidor.salasAbiertas.obtenerSala(salaAux));
 						siguiente = new EstadoEnSala(this.atendedor);
 					}
-				} else if (comandoSalasAux instanceof ComandoUnirseSala c) {
+				} else if (comandoSalasAux instanceof ComandoUnirseSala) {
+					ComandoUnirseSala c = (ComandoUnirseSala) comandoSalasAux;
 					salaAux = c.obtenerSala();
 					if (salaAux != null && Servidor.salasAbiertas.existeSala(salaAux)) {
 						this.atendedor.setSala(Servidor.salasAbiertas.obtenerSala(salaAux));
