@@ -51,7 +51,6 @@ public class LectorTecladoEnSala extends Thread {
 				}
 			}
 		} catch (IOException e) {
-			e.printStackTrace();
 		} finally {
 			TerminalHelper.restaurarEstado();
 		}
