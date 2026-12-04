@@ -70,7 +70,8 @@ public class GestorSalaEspera implements ServicioSalaEspera {
 				this.servidor.enviarComando(new ComandoActualizarSala());
 				Respuesta respuesta = this.servidor.leerRespuesta();
 
-				if (respuesta instanceof RespuestaActualizarSala r) {
+				if (respuesta instanceof RespuestaActualizarSala) {
+					RespuestaActualizarSala r = (RespuestaActualizarSala) respuesta;
 					return new Resultado<EstadoSala>(true, r.obtenerDato());
 				}
 
