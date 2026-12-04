@@ -108,7 +108,8 @@ public class Renderizador implements ServicioRenderizador {
 			if (e instanceof Fantasma) {
 				caracter = caracterFantasma;
 				color = CYAN;
-			} else if (e instanceof Jugador j) {
+			} else if (e instanceof Jugador) {
+				Jugador j = (Jugador) e;
 				if (j.esAnfitrion()) {
 					caracter = j.vivo() ? caracterAnfitrion : caracterVacio;
 					this.mostrarMensaje(offsetFila, offsetCol, "Anfitrión -- Vidas : " + j.vidas() + " Puntuación : " + j.puntuacion());
