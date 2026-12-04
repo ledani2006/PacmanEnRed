@@ -7,6 +7,7 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.locks.ReadWriteLock;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
+import java.util.Collections;
 
 import Generico.Codificable;
 
@@ -33,7 +34,7 @@ public class Salas implements Codificable, Iterable<Sala>{
 		this.lock.readLock().lock();
 		
 		try {
-			return Collections.unmodifiableList(new ArrayList<>(listaOriginal));
+			return Collections.unmodifiableList(new ArrayList<>(this.salas.values()));
 		} finally {
 			this.lock.readLock().unlock(); 
 		}
