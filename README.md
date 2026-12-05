@@ -9,3 +9,6 @@ Después puedes arrancar los clientes (en linux con el fichero .sh, en Windows c
 Cuando te aparezca un menú debes presionar la tecla con el número de la opción que desees y presionar 'Enter'.
 
 Sigue las indicaciones de la aplicación.
+
+## Otro
+Me he tomado la molestia de hacer que sea compatible con la versión de Java de los laboratorios (Java 8).
